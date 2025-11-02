@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251102183014" />
+	<link rel="stylesheet" href="./css/style.min.css?_v=20251102183014">
+	<title>Home | EscortHub</title>
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__blocks">
+					<div class="header__top">
+						<div class="header__left">
+							<a href="index.html" class="logo" aria-label="Logo">
+								<img src="img/svg/logo.svg" alt="Logo" draggable="false">
+							</a>
+
+							<nav class="menu hide-mobile">
+								<ul class="menu__list">
+									<li class="menu__item">
+										<a href="category.html">Holky na sex</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="#!">Erotické masáže</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="#!">BDSM</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="podniky.html">Podniky</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="blog.html">Blog</a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+
+						<!--  -->
+
+						<div class="header__right">
+
+							<!-- Language replacement -->
+							<div class="languages hide-mobile">
+								<div class="languages__item">
+									<img src="img/svg/language.svg" draggable="false" alt="">
+
+									<p class="selected-lang">CS</p>
+
+									<!-- Випадаючий список -->
+									<div class="languages__dropdown">
+										<div class="languages__dropdown-pad">
+											<p data-lang="ENG">ENG</p>
+											<p data-lang="DE">DE</p>
+											<p data-lang="CS">CS</p>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Buttons -->
+
+							<!-- ==================================== -->
+							<!-- Vanessa -->
+
+							<!-- <a href="#!" class="account-btn">
+                        <svg class="icon" width="18" height="18">
+                            <use xlink:href="img/icons/icons.svg#profile-02"></use>
+                        </svg>
+
+                        <span class="name">Vanessa</span>
+                    </a> -->
+
+							<!-- ==================================== -->
+
+
+							<a href="#!" class="btn log-in" aria-label="Přihlásit">Přihlásit</a>
+							<a href="#!" class="btn register dívku hide-mobile" aria-label="Registrovat dívku ">Registrovat
+								dívku</a>
+
+							<!-- Burger btn -->
+
+							<div class="burger-icon">
+								<img src="img/svg/burger-menu.svg" draggable="false" alt="">
+							</div>
+						</div>
+					</div>
+
+					<div class="header__below show-mobile">
+						<nav class="menu">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="category.html">Holky na sex</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="#!">Erotické masáže</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="#!">BDSM</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="podniky.html">Podniky</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+
+					<div class="burger-menu">
+						<div class="burger-menu__blocks">
+							<nav class="menu">
+								<ul class="menu__list">
+									<li class="menu__item">
+										<a href="category.html">Holky na sex</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="#!">Erotické masáže</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="#!">BDSM</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="podniky.html">Podniky</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="blog.html">Blog</a>
+									</li>
+								</ul>
+							</nav>
+
+							<div class="burger-menu__below">
+								<div class="languages">
+									<div class="languages__item">
+										<img src="img/svg/language.svg" draggable="false" alt="">
+
+										<p>CS</p>
+									</div>
+								</div>
+
+								<a href="#!" class="btn register" aria-label="Registrovat dívku ">Registrovat
+									dívku</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+
+			<div class="modal-login" id="modalLogin">
+				<div class="modal-login__overlay"></div>
+
+				<div class="modal-login__content">
+
+					<form class="account-form__body">
+						<div class="account-form__group">
+
+							<h2>Osobní účet</h2>
+
+							<input class="account-form__input" type="email" id="email" placeholder="Emailová adresa" />
+
+							<input class="account-form__input input-name" type="text" id="fullName" placeholder="Heslo" />
+
+							<a href="#!" class="update" aria-label="Obnovit heslo">Obnovit heslo</a>
+
+						</div>
+
+						<div class="account-form__group2">
+							<div class="check">
+								<input type="checkbox" id="check1">
+								<label for="check1">
+									<span>Zapamatovat si mě</span>
+									<span class="check-icon__border">
+										<img src="img/svg/check.svg" class="check-icon" draggable="false" alt="">
+									</span>
+								</label>
+							</div>
+
+							<button type="submit" class="btn account-form__btn">
+								Přihlásit se
+							</button>
+
+							<button type="submit" class="btn account-form__btn register-girl">
+								Registrovat dívku
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+			<div class="blog-page">
+				<main class="search">
+					<div class="search__container">
+						<div class="search__blocks">
+							<div class="search__top">
+								<div class="questionnaire__top">
+									<a href="category.html" aria-label="Články o sexu">← Články o sexu</a>
+								</div>
+								<h1 class="search__title">Články o sexu</h1>
+							</div>
+
+							<div class="search-badge">
+								<div class="search-badge__slider">
+									<div class="swiper-wrapper">
+										<a href="#!" class="swiper-slide search-badge__slide active">Fetišismus</a>
+										<a href="#!" class="swiper-slide search-badge__slide">Lidské tělo</a>
+										<a href="#!" class="swiper-slide search-badge__slide">Pohlavní nemoci</a>
+										<a href="#!" class="swiper-slide search-badge__slide">Porno výrazy</a>
+										<a href="#!" class="swiper-slide search-badge__slide">Sexuální deviace</a>
+										<a href="#!" class="swiper-slide search-badge__slide">Sexuální polohy</a>
+										<a href="#!" class="swiper-slide search-badge__slide">Sexuální slovník</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Pardubice</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Olomouc</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Ostrava</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Hradec Králové</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Hradec Králové</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Hradec Králové</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Hradec Králové</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Hradec Králové</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Hradec Králové</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Hradec Králové</a>
+										<a href="#!" class="swiper-slide search-badge__slide">sex Hradec Králové</a>
+									</div>
+
+									<div class="swiper-button-prev search-badge__prev"></div>
+									<div class="swiper-button-next search-badge__next"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</main>
+
+				<div class="blog">
+					<div class="blog__container">
+						<div class="blog__blocks">
+							<div class="blog__list">
+								<div class="blog__item">
+									<a href="blog-single.html" class="blog__top">
+										<h2>Cyber sex</h2>
+										<p class="autor">Autor: Monika Červenková</p>
+									</a>
+
+									<div class="blog__info">
+										<img src="img/blog/blog-01.webp" draggable="false" alt="">
+
+										<p class="descript">
+											Cyber sex je sexuální aktivita (většinou se jedná o masturbaci) přes
+											internet nebo mobilní telefon, která nezahrnuje osobní kontakt a je
+											praktikován například skrze erotický livechat. Je také známý jako sex přes
+											internet, sex přes telefon nebo virtuální sex. Tento článek popisuje různé
+											příklady kybersexu.
+										</p>
+
+										<div class="data__descript">
+											<p class="text">
+												Cyber sex je sexuální aktivita (většinou se jedná o masturbaci) přes
+												internet nebo mobilní telefon, která nezahrnuje osobní
+												<span class="more-text" style="display: none;">
+													kontakt a je praktikován například skrze erotický livechat. Je také
+													známý jako sex přes internet, sex přes telefon nebo virtuální sex.
+													Tento článek popisuje různé příklady kybersexu
+												</span>
+
+												<a href="#" class="toggle-text">Celý text</a>
+											</p>
+										</div>
+									</div>
+								</div>
+
+								<div class="blog__item">
+									<div class="blog__top">
+										<h2>Peep show</h2>
+										<p class="autor">Autor: Monika Červenková</p>
+									</div>
+
+									<div class="blog__info">
+										<img src="img/blog/blog-02.webp" draggable="false" alt="">
+
+										<p class="descript">
+											Peep show znamená, že se účastníte, jako pozorovatel živé sex show, kterou
+											máte možnost sledovat před kukátko, díru ve zdi, nebo za neprůhledným sklem.
+											Peep show byly oblíbené zejména z důvodu, že tato aktivita kombinovala pocit
+											napětí a vzrušení, který člověk může pocítiti při voyerismu.
+										</p>
+
+										<div class="data__descript">
+											<p class="text">
+												Cyber sex je sexuální aktivita (většinou se jedná o masturbaci) přes
+												internet nebo mobilní telefon, která nezahrnuje osobní
+												<span class="more-text" style="display: none;">
+													kontakt a je praktikován například skrze erotický livechat. Je také
+													známý jako sex přes internet, sex přes telefon nebo virtuální sex.
+													Tento článek popisuje různé příklady kybersexu
+												</span>
+
+												<a href="#" class="toggle-text">Celý text</a>
+											</p>
+										</div>
+									</div>
+								</div>
+
+								<div class="blog__item">
+									<div class="blog__top">
+										<h2>Hairy porno neboli chlupaté kundy</h2>
+										<p class="autor">Autor: Monika Červenková</p>
+									</div>
+
+									<div class="blog__info">
+										<img src="img/blog/blog-03.webp" draggable="false" alt="">
+
+										<p class="descript">
+											Hairy porno by se mohlo zdát, že pomalu mizí z nabídky materiálu pro
+											dospělé. Ženské pornohvězdy už nemají chlupaté kundy a i někdo, kdo nikdy
+											neviděl porno, by vám to pravděpodobně řekl. Je to trend, který se v
+											posledních několika desetiletích prosadil v západní kultuře. Vyholené
+											rozkroky jsou tak...
+										</p>
+
+										<div class="data__descript">
+											<p class="text">
+												Cyber sex je sexuální aktivita (většinou se jedná o masturbaci) přes
+												internet nebo mobilní telefon, která nezahrnuje osobní
+												<span class="more-text" style="display: none;">
+													kontakt a je praktikován například skrze erotický livechat. Je také
+													známý jako sex přes internet, sex přes telefon nebo virtuální sex.
+													Tento článek popisuje různé příklady kybersexu
+												</span>
+
+												<a href="#" class="toggle-text">Celý text</a>
+											</p>
+										</div>
+									</div>
+								</div>
+
+								<div class="blog__item">
+									<div class="blog__top">
+										<h2>Co je akrotomofilie?</h2>
+										<p class="autor">Autor: Monika Červenková</p>
+									</div>
+
+									<div class="blog__info">
+										<img src="img/blog/blog-04.webp" draggable="false" alt="">
+
+										<p class="descript">
+											Akrotomofilie je fetiš, kdy jedinec má silnou sexuální touhu pro osoby,
+											které si podstoupily amputaci. Termín pochází z řeckých slov akron, což
+											znamená končetina, tomos, což znamená „řez“ a philia, což znamená láska.
+											Akrotomofilie je někdy známá pod pojmem amelotatismus. Většina z nich
+											jsou...
+										</p>
+
+										<div class="data__descript">
+											<p class="text">
+												Cyber sex je sexuální aktivita (většinou se jedná o masturbaci) přes
+												internet nebo mobilní telefon, která nezahrnuje osobní
+												<span class="more-text" style="display: none;">
+													kontakt a je praktikován například skrze erotický livechat. Je také
+													známý jako sex přes internet, sex přes telefon nebo virtuální sex.
+													Tento článek popisuje různé příklady kybersexu
+												</span>
+
+												<a href="#" class="toggle-text">Celý text</a>
+											</p>
+										</div>
+									</div>
+								</div>
+
+								<div class="blog__item">
+									<div class="blog__top">
+										<h2>Víte co znamená pojem versatile?</h2>
+										<p class="autor">Autor: Monika Červenková</p>
+									</div>
+
+									<div class="blog__info">
+										<img src="img/blog/blog-05.webp" draggable="false" alt="">
+
+										<p class="descript">
+											Nahoře, dole a versatil jsou sexuální termíny používané k popisu preferencí
+											člověka v posteli. Zatímco slova „nahoře“ a „dole“ byla poprvé použita k
+											popisu dynamiky moci, být versatile znamená užívat si obou poloh.
+										</p>
+
+										<div class="data__descript">
+											<p class="text">
+												Cyber sex je sexuální aktivita (většinou se jedná o masturbaci) přes
+												internet nebo mobilní telefon, která nezahrnuje osobní
+												<span class="more-text" style="display: none;">
+													kontakt a je praktikován například skrze erotický livechat. Je také
+													známý jako sex přes internet, sex přes telefon nebo virtuální sex.
+													Tento článek popisuje různé příklady kybersexu
+												</span>
+
+												<a href="#" class="toggle-text">Celý text</a>
+											</p>
+										</div>
+									</div>
+								</div>
+
+								<a href="#!" class="btn register">Zobrazit další</a>
+							</div>
+
+							<div class="blog-content">
+								<div class="blog-content__blocks">
+									<h3>Nejoblíbenější</h3>
+
+									<div class="blog-content__list">
+										<div class="blog-content__item">
+											<h4>POV – víte co znamená?</h4>
+											<p>10 541 zobrazení</p>
+										</div>
+
+										<div class="blog-content__item">
+											<h4>Dogging neboli sex na veřejnosti</h4>
+											<p>6 112 zobrazení</p>
+										</div>
+
+										<div class="blog-content__item">
+											<h4>D jako disciplína v BDSM</h4>
+											<p>4 013 zobrazení</p>
+										</div>
+
+										<div class="blog-content__item">
+											<h4>Erotografomanie</h4>
+											<p>3 874 zobrazení</p>
+										</div>
+
+										<div class="blog-content__item">
+											<h4>Kdo jsou leathers neboli subkultura takzvaných kožeňáků?</h4>
+											<p>3 001 zobrazení</p>
+										</div>
+
+										<div class="blog-content__item">
+											<h4>Rozhovor s majitelem Kalhotkomat.cz</h4>
+											<p>2 434 zobrazení</p>
+										</div>
+
+										<div class="blog-content__item">
+											<h4>Hentai a anime, je to to samé?</h4>
+											<p>2 124 zobrazení</p>
+										</div>
+
+
+										<div class="blog-content__item">
+											<h4>Co je bazuka neboli bazooka? Není to jen zbraň
+											</h4>
+											<p>1 663 zobrazení</p>
+										</div>
+
+										<div class="blog-content__item">
+											<h4>Co je akrotomofilie?</h4>
+											<p>1 104 zobrazení</p>
+										</div>
+
+										<div class="blog-content__item">
+											<h4>Peep show</h4>
+											<p>962 zobrazení</p>
+										</div>
+									</div>
+
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="footer">
+			<div class="footer__container">
+				<div class="footer__blocks">
+					<div class="footer__top">
+						<div class="footer__left-top">
+							<a href="index.html" class="logo" aria-label="Logo">
+								<img src="img/svg/logo.svg" alt="Logo" draggable="false">
+							</a>
+
+							<div class="footer-menu">
+								<div class="footer-menu__blocks">
+									<div class="footer-menu__column">
+										<h3 class="footer-menu__title">Praktiky</h3>
+										<ul class="footer-menu__list">
+											<li class="footer-menu__item"><a href="category.html">Holky na sex</a></li>
+											<li class="footer-menu__item"><a href="#!">Erotické masáže</a></li>
+											<li class="footer-menu__item"><a href="#!">BDSM</a></li>
+										</ul>
+									</div>
+
+									<div class="footer-menu__column">
+										<h3 class="footer-menu__title">Užitečné</h3>
+										<ul class="footer-menu__list">
+											<li class="footer-menu__item"><a href="podniky.html">Podmínky</a></li>
+											<li class="footer-menu__item"><a href="blog.html">Blog</a></li>
+											<li class="footer-menu__item"><a href="#!">Kontakt</a></li>
+										</ul>
+									</div>
+
+									<div class="footer-menu__column">
+										<h3 class="footer-menu__title">Dokumenty</h3>
+										<ul class="footer-menu__list">
+											<li class="footer-menu__item"><a href="#!">Obchodní podmínky</a>
+											</li>
+											<li class="footer-menu__item"><a href="#!">Odstoupení od smlouvy</a>
+											</li>
+											<li class="footer-menu__item"><a href="#!">Podmínky užití webového
+													rozhraní</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="footer__right-top">
+							<div class="buttons">
+								<a href="#!" class="btn log-in" aria-label="Přihlásit">Přihlásit</a>
+								<a href="#!" class="btn register" aria-label="Registrovat dívku">Registrovat dívku</a>
+							</div>
+
+							<div class="social-info">
+								<a href="malto:Support@escorthub.com" class="mail" aria-label="Support@escorthub.com">Support@escorthub.com</a>
+
+								<a href="#!" class="help" aria-label="Technická podpora">Technická podpora</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="footer__below">
+						<p class="copyright">
+							©2025 EscortHub
+						</p>
+
+						<div class="footer__languages">
+							<div class="footer__languages__item">
+								<svg class="icon footer__languages-icon">
+									<use xlink:href="img/icons/icons.svg#language"></use>
+								</svg>
+
+								<p>CS</p>
+							</div>
+
+							<a href="#!" class="btn up">
+								Nahoru
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="footer-mobile">
+					<div class="footer-mobile__blocks">
+						<div class="footer-mobile__top">
+							<a href="index.html" class="logo" aria-label="Logo">
+								<img src="img/svg/logo.svg" alt="Logo" draggable="false">
+							</a>
+
+							<div class="footer__languages">
+								<div class="footer__languages__item">
+									<svg class="icon footer__languages-icon">
+										<use xlink:href="img/icons/icons.svg#language"></use>
+									</svg>
+
+									<p>CS</p>
+								</div>
+
+								<a href="#!" class="btn log-in" aria-label="Přihlásit">Přihlásit</a>
+							</div>
+						</div>
+
+						<div class="footer__right-top">
+							<div class="buttons">
+								<a href="#!" class="btn register" aria-label="Registrovat dívku">Registrovat dívku</a>
+							</div>
+
+							<div class="social-info">
+								<a href="malto:Support@escorthub.com" class="mail" aria-label="Support@escorthub.com">Support@escorthub.com</a>
+
+								<a href="#!" class="help" aria-label="Technická podpora">Technická podpora</a>
+							</div>
+						</div>
+
+
+						<div class="footer-menu">
+							<div class="footer-menu__blocks">
+								<div class="footer-menu__column">
+									<h3 class="footer-menu__title">Praktiky</h3>
+									<ul class="footer-menu__list">
+										<li class="footer-menu__item"><a href="category.html">Holky na sex</a></li>
+										<li class="footer-menu__item"><a href="#!">Erotické masáže</a></li>
+										<li class="footer-menu__item"><a href="#!">BDSM</a></li>
+									</ul>
+								</div>
+
+								<div class="footer-menu__column">
+									<h3 class="footer-menu__title">Užitečné</h3>
+									<ul class="footer-menu__list">
+										<li class="footer-menu__item"><a href="podniky.html">Podmínky</a></li>
+										<li class="footer-menu__item"><a href="blog.html">Blog</a></li>
+										<li class="footer-menu__item"><a href="#!">Kontakt</a></li>
+									</ul>
+								</div>
+
+								<div class="footer-menu__column">
+									<h3 class="footer-menu__title">Dokumenty</h3>
+									<ul class="footer-menu__list">
+										<li class="footer-menu__item"><a href="#!">Obchodní podmínky</a>
+										</li>
+										<li class="footer-menu__item"><a href="#!">Odstoupení od smlouvy</a>
+										</li>
+										<li class="footer-menu__item"><a href="#!">Podmínky užití webového
+												rozhraní</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+
+						<div class="footer__below">
+							<p class="copyright">
+								©2025 EscortHub
+							</p>
+
+							<div class="footer__languages">
+								<a href="#!" class="btn up">
+									Nahoru
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="footer__copyright">
+				<div class="footer__copyright__container">
+					<p class="hide-mobile">
+						Provozovatel stránky nezaručuje aktuálnost a pravdivost inzerátů zde zveřejněných. Každý inzerát je
+						plnou odpovědností jeho vlastníka. Tato stránka slouží především k prezentaci reklamních inzerátů a
+						jako informační platforma, avšak nemá žádnou spojitost ani odpovědnost za obsah ani jednání stránek
+						či jednotlivců uvedených na ní. Poskytujeme prostor pro reklamu a nezabýváme se žádným způsobem
+						eskortní či prostituční činností. Vyzýváme návštěvníky, aby nám ohlásili jakýkoli podezřelý nebo
+						nelegální obsah. Nepřebíráme žádnou zodpovědnost a nezodpovídáme za obsah nebo činnost webových
+						stránek třetích stran či jednotlivců, na které můžete přistupovat prostřednictvím odkazů, e-mailů
+						nebo telefonních kontaktů z naší stránky.
+					</p>
+
+					<div class="data__descript">
+						<p class="text">
+							Provozovatel stránky nezaručuje aktuálnost a pravdivost inzerátů zde zveřejněných. Každý inzerát je
+							plnou odpovědností jeho vlastníka. Tato stránka slouží především k prezentaci reklamních
+							<span class="more-text" style="display: none;">
+								inzerátů a
+								jako informační platforma, avšak nemá žádnou spojitost ani odpovědnost za obsah ani jednání
+								stránek
+								či jednotlivců uvedených na ní. Poskytujeme prostor pro reklamu a nezabýváme se žádným způsobem
+								eskortní či prostituční činností. Vyzýváme návštěvníky, aby nám ohlásili jakýkoli podezřelý nebo
+								nelegální obsah. Nepřebíráme žádnou zodpovědnost a nezodpovídáme za obsah nebo činnost webových
+								stránek třetích stran či jednotlivců, na které můžete přistupovat prostřednictvím odkazů,
+								e-mailů
+								nebo telefonních kontaktů z naší stránky.
+							</span>
+							<a href="#" class="toggle-text">Celý text</a>
+						</p>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20251102183014"></script>
+	<script src="js/app.min.js?_v=20251102183014"></script>
+</body>
+
+</html>

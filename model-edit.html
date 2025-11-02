@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251102183014" />
+	<link rel="stylesheet" href="./css/style.min.css?_v=20251102183014">
+	<title>Model edit | EscortHub</title>
+</head>
+
+<body>
+	<div class="wrapper">
+
+		<header class="header header2">
+			<div class="header__container">
+				<div class="header__blocks">
+					<div class="header__top">
+						<div class="header__left">
+							<a href="index.html" class="logo" aria-label="Logo">
+								<img src="../img/svg/logo.svg" alt="Logo" draggable="false">
+							</a>
+
+							<nav class="menu hide-mobile">
+								<ul class="menu__list">
+									<li class="menu__item">
+										<a href="category.html">Holky na sex</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="#!">Erotické masáže</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="#!">BDSM</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="podniky.html">Podniky</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="blog.html">Blog</a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+
+						<!--  -->
+
+						<div class="header__right">
+
+							<!-- Language replacement -->
+							<div class="languages hide-mobile">
+								<div class="languages__item">
+									<img src="../img/svg/language.svg" draggable="false" alt="">
+
+									<p class="selected-lang">CS</p>
+
+									<!-- Випадаючий список -->
+									<div class="languages__dropdown">
+										<div class="languages__dropdown-pad">
+											<p data-lang="ENG">ENG</p>
+											<p data-lang="DE">DE</p>
+											<p data-lang="CS">CS</p>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Buttons -->
+
+							<div class="account-settings">
+								<div class="search-dropdown__item">
+									<button class="account-form__input search-dropdown__toggle">
+										<p>Nastavení účtu</p>
+
+										<img src="img/svg/arrow.svg" draggable="false" alt="">
+									</button>
+
+									<ul class="search-dropdown__list" style="height: 0px;">
+										<div class="search-dropdown__inner">
+											<li class="search-dropdown__item"><a href="#!">Jihočeský</a>
+											</li>
+											<li class="search-dropdown__item"><a href="#!">Kraj
+													Vysočina</a>
+											</li>
+											<li class="search-dropdown__item"><a href="#!">Moravskoslezský</a>
+											</li>
+										</div>
+									</ul>
+								</div>
+							</div>
+
+							<!-- Burger btn -->
+
+							<div class="burger-icon">
+								<img src="../img/svg/burger-menu.svg" draggable="false" alt="">
+							</div>
+						</div>
+					</div>
+
+					<div class="header__below show-mobile">
+						<nav class="menu">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="category.html">Holky na sex</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="#!">Erotické masáže</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="#!">BDSM</a>
+								</li>
+
+								<li class="menu__item">
+									<a href="podniky.html">Podniky</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+
+					<div class="burger-menu">
+						<div class="burger-menu__blocks">
+							<nav class="menu">
+								<ul class="menu__list">
+									<li class="menu__item">
+										<a href="category.html">Holky na sex</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="#!">Erotické masáže</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="#!">BDSM</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="podniky.html">Podniky</a>
+									</li>
+
+									<li class="menu__item">
+										<a href="blog.html">Blog</a>
+									</li>
+								</ul>
+							</nav>
+
+							<div class="burger-menu__below">
+								<div class="languages">
+									<div class="languages__item">
+										<img src="../img/svg/language.svg" draggable="false" alt="">
+
+										<p>CS</p>
+									</div>
+								</div>
+
+								<a href="#!" class="btn register" aria-label="Registrovat dívku ">Registrovat
+									dívku</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+		<div class="wrapper-container">
+			<div class="modal-login" id="modalLogin">
+				<div class="modal-login__overlay"></div>
+
+				<div class="modal-login__content">
+
+					<form class="account-form__body">
+						<div class="account-form__group">
+
+							<h2>Osobní účet</h2>
+
+							<input class="account-form__input" type="email" id="email" placeholder="Emailová adresa" />
+
+							<input class="account-form__input input-name" type="text" id="fullName" placeholder="Heslo" />
+
+							<a href="#!" class="update" aria-label="Obnovit heslo">Obnovit heslo</a>
+
+						</div>
+
+						<div class="account-form__group2">
+							<div class="check">
+								<input type="checkbox" id="check1">
+								<label for="check1">
+									<span>Zapamatovat si mě</span>
+									<span class="check-icon__border">
+										<img src="img/svg/check.svg" class="check-icon" draggable="false" alt="">
+									</span>
+								</label>
+							</div>
+
+							<button type="submit" class="btn account-form__btn">
+								Přihlásit se
+							</button>
+
+							<button type="submit" class="btn account-form__btn register-girl">
+								Registrovat dívku
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+			<div class="model-edit-page">
+				<div class="model-edit">
+
+					<div class="title-block">
+						<div class="title-block__container">
+							<div class="title-block__blocks">
+								<a href="category.html" class="title-block__login" aria-label="Můj profil">← Můj
+									profil</a>
+
+								<div class="title-block__blocks-2">
+									<h1>Upravit profil</h1>
+
+									<p>Profil není aktivní. Váš profil je nyní schvalován administrátorem</p>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="account-form">
+						<div class="account-form__container">
+							<div class="account-form__wrap">
+								<div class="account-form__blocks">
+									<div class="step-02">
+
+										<div class="account-form__block">
+
+											<div class="account-form__wrapper">
+
+												<form class="account-form__body">
+
+													<div class="account-form__group">
+														<p class="account-form__label">Kontakty</p>
+														<div class="account-form__contacts">
+															<input class="account-form__input" type="text" placeholder="767 221 316">
+															<input class="account-form__input" type="text" placeholder="wa.me/767221316">
+															<input class="account-form__input" type="text" placeholder="t.me/MartinKurtElite">
+														</div>
+
+														<div class="explanation show-mobile">
+															<p>Uveďte přímé odkazy na vaše sociální sítě jako v
+																příkladu.
+															</p>
+
+															<p>
+																WhatsApp: <span>wa.me/ххххххххх</span>
+															</p>
+
+															<p>
+																Telegram: <span>t.me/username</span>
+															</p>
+														</div>
+													</div>
+
+													<div class="account-form__group">
+														<label class="account-form__label" for="name">Adresa</label>
+
+														<div class="account-form__contacts">
+															<div class="search-dropdown__item">
+																<button class="account-form__input2 search-dropdown__toggle">
+																	<p>Czech Republic</p>
+
+																	<img src="img/svg/arrow.svg" draggable="false" alt="">
+																</button>
+
+																<ul class="search-dropdown__list">
+																	<div class="search-dropdown__inner">
+																		<li class="search-dropdown__item"><a href="#!">Jihočeský</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Kraj
+																				Vysočina</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Moravskoslezský</a>
+																		</li>
+																	</div>
+																</ul>
+															</div>
+
+															<div class="search-dropdown__item">
+																<button class="account-form__input2 search-dropdown__toggle">
+																	<p>Praha 5</p>
+
+																	<img src="img/svg/arrow.svg" draggable="false" alt="">
+																</button>
+
+																<ul class="search-dropdown__list">
+																	<div class="search-dropdown__inner">
+																		<li class="search-dropdown__item"><a href="#!">Jihočeský</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Kraj
+																				Vysočina</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Moravskoslezský</a>
+																		</li>
+																	</div>
+																</ul>
+															</div>
+
+															<div class="search-dropdown__item">
+																<input class="account-form__input" type="text" placeholder="Náměstí I.P.Pavlova">
+															</div>
+														</div>
+													</div>
+
+													<div class="account-form__group">
+														<label class="account-form__label" for="name">Vaše
+															parametry</label>
+
+														<div class="account-form__contacts">
+															<div class="search-dropdown__item">
+																<button class="account-form__input2 search-dropdown__toggle">
+																	<p>25 let</p>
+
+																	<img src="img/svg/arrow.svg" draggable="false" alt="">
+																</button>
+
+																<ul class="search-dropdown__list">
+																	<div class="search-dropdown__inner">
+																		<li class="search-dropdown__item"><a href="#!">Jihočeský</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Kraj
+																				Vysočina</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Moravskoslezský</a>
+																		</li>
+																	</div>
+																</ul>
+															</div>
+
+															<div class="search-dropdown__item">
+																<button class="account-form__input2 search-dropdown__toggle">
+																	<p>172 cm</p>
+
+																	<img src="img/svg/arrow.svg" draggable="false" alt="">
+																</button>
+
+																<ul class="search-dropdown__list">
+																	<div class="search-dropdown__inner">
+																		<li class="search-dropdown__item"><a href="#!">Jihočeský</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Kraj
+																				Vysočina</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Moravskoslezský</a>
+																		</li>
+																	</div>
+																</ul>
+															</div>
+
+															<div class="search-dropdown__item">
+																<button class="account-form__input2 search-dropdown__toggle">
+																	<p>50 kg</p>
+
+																	<img src="img/svg/arrow.svg" draggable="false" alt="">
+																</button>
+
+																<ul class="search-dropdown__list">
+																	<div class="search-dropdown__inner">
+																		<li class="search-dropdown__item"><a href="#!">Jihočeský</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Kraj
+																				Vysočina</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Moravskoslezský</a>
+																		</li>
+																	</div>
+																</ul>
+															</div>
+
+															<div class="search-dropdown__item">
+																<button class="account-form__input2 search-dropdown__toggle">
+																	<p>Prsa 3</p>
+
+																	<img src="img/svg/arrow.svg" draggable="false" alt="">
+																</button>
+
+																<ul class="search-dropdown__list">
+																	<div class="search-dropdown__inner">
+																		<li class="search-dropdown__item"><a href="#!">Jihočeský</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Kraj
+																				Vysočina</a>
+																		</li>
+																		<li class="search-dropdown__item"><a href="#!">Moravskoslezský</a>
+																		</li>
+																	</div>
+																</ul>
+															</div>
+
+
+														</div>
+
+														<textarea class="account-form__textarea" placeholder="Jsem sexy, mazlivá blondýnka Emma, mam krásné prsa číslo 3. Mohu ti nabídnou GFE v klasice je 69, oral s, za příplatek je možný i oral bez a análek."></textarea>
+													</div>
+
+													<div class="custom-toggle-block">
+														<p class="custom-toggle-block__label">Jazyky:</p>
+														<div class="custom-toggle-block__list">
+															<button type="button" class="custom-toggle-block__item">
+																<img src="img/svg/check.svg" class="check" draggable="false" alt="">
+																<p>CZE</p>
+															</button>
+
+															<button type="button" class="custom-toggle-block__item">
+																<img src="img/svg/check.svg" class="check" draggable="false" alt="">
+																<p>ENG</p>
+															</button>
+
+															<button type="button" class="custom-toggle-block__item">
+																<img src="img/svg/check.svg" class="check" draggable="false" alt="">
+																<p>FRA</p>
+															</button>
+
+															<button type="button" class="custom-toggle-block__item">
+																<img src="img/svg/check.svg" class="check" draggable="false" alt="">
+																<p>SVK</p>
+															</button>
+
+															<button type="button" class="custom-toggle-block__item">
+																<img src="img/svg/check.svg" class="check" draggable="false" alt="">
+																<p>UA</p>
+															</button>
+
+															<button type="button" class="custom-toggle-block__item">
+																<img src="img/svg/check.svg" class="check" draggable="false" alt="">
+																<p>RU</p>
+															</button>
+
+															<button type="button" class="custom-toggle-block__item">
+																<img src="img/svg/check.svg" class="check" draggable="false" alt="">
+																<p>DE</p>
+															</button>
+														</div>
+													</div>
+												</form>
+
+												<div class="explanation hide-mobile">
+													<p>Uveďte přímé odkazy na vaše sociální sítě jako v příkladu. </p>
+
+													<p>
+														WhatsApp: <span>wa.me/ххххххххх</span>
+													</p>
+
+													<p>
+														Telegram: <span>t.me/username</span>
+													</p>
+												</div>
+											</div>
+										</div>
+
+										<!--  -->
+
+										<div class="account-form__block">
+											<div class="account-form__step">
+												<div class="your-offers">
+													<div class="your-offers__blocks custom-toggle-block">
+														<div class="your-offers__block">
+															<div class="choose-categories__top">
+																<h2>Vyberte služby, které nabízíte</h2>
+															</div>
+
+															<div class="choose-categories__list custom-toggle-block__list">
+
+																<button type="button" class="custom-toggle-block__item active">
+																	<p>Praktiky</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<p>Druh masáže</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<p>BDSM</p>
+																</button>
+															</div>
+														</div>
+
+														<div class="offer-addition">
+															<p class="descript">*Můžete vybrat jeden nebo více parametrů
+															</p>
+
+															<div class="choose-categories__list custom-toggle-block__list">
+
+																<button type="button" class="custom-toggle-block__item active">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Anální sex</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Autoerotika</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Čtyřka</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Doprovod do společnosti</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Escort</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Facesitting</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Fingering</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Fisting</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Footjob</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>GFE</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Grupáč</p>
+																</button>
+
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Handjob</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item active">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Hluboký orál</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Klasika</p>
+																</button>
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Lesbi show</p>
+																</button>
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Piss</p>
+																</button>
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Líbání</p>
+																</button>
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Lízání análu</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Orál</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Orál bez ochrany</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Polykání semene</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Pánský anál</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Připínák</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item active">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Sex po telefonu</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Shemale</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Společnice</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item active">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Squirt</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Striptýz</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Trojka</p>
+																</button>
+
+																<button type="button" class="custom-toggle-block__item">
+																	<img src="img/svg/check.svg" draggable="false" alt="">
+																	<p>Tvrdý sex</p>
+																</button>
+
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+
+										<!--  -->
+
+										<div class="choose-categories">
+											<div class="choose-categories__blocks custom-toggle-block">
+												<div class="choose-categories__top">
+													<h2>Vyberte, v jakých kategoriích se chcete na webu zobrazit</h2>
+
+													<p>
+														Můžete vybrat maximálně dvě kategorie: <br>
+														Sex + BDSM nebo pouze Masáž
+													</p>
+												</div>
+
+												<div class="choose-categories__list custom-toggle-block__list">
+
+													<button type="button" class="custom-toggle-block__item active">
+														<img src="img/svg/check-black.svg" class="check" draggable="false" alt="">
+														<p>Sex</p>
+													</button>
+
+													<button type="button" class="custom-toggle-block__item">
+														<img src="img/svg/check-black.svg" class="check" draggable="false" alt="">
+														<p>Masáže</p>
+													</button>
+
+													<button type="button" class="custom-toggle-block__item">
+														<img src="img/svg/check-black.svg" class="check" draggable="false" alt="">
+														<p>BDSM</p>
+													</button>
+												</div>
+											</div>
+										</div>
+
+										<!--  -->
+
+										<div class="search-parameters">
+											<div class="search-parameters__blocks">
+												<div class="search-parameters__top">
+													<h2>Vyplňte parametry vyhledávání</h2>
+
+													<p>
+														Potenciální zákazníci vás tak najdou rychleji.
+														Můžete vybrat jeden nebo více parametrů
+													</p>
+												</div>
+
+												<div class="search-parameters__list">
+													<div class="search-dropdown__item">
+														<button class="search-dropdown__toggle btn">
+															<span>Vyberte postavu</span>
+
+															<img src="img/svg/arrow.svg" draggable="false" alt="">
+														</button>
+
+														<div class="search-dropdown__list" style="height: 0px;">
+															<ul class="search-dropdown__inner">
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		postavu</a>
+																</li>
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		postavu</a>
+																</li>
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		postavu</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+
+													<div class="search-dropdown__item">
+														<button class="search-dropdown__toggle btn">
+															<span>Vyberte převleky a role</span>
+
+															<img src="img/svg/arrow.svg" draggable="false" alt="">
+														</button>
+
+														<div class="search-dropdown__list" style="height: 0px;">
+															<ul class="search-dropdown__inner">
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		převleky a role</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		převleky a role</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		převleky a role</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+
+													<div class="search-dropdown__item">
+														<button class="search-dropdown__toggle btn">
+															<span>Vyberte zkušenosti</span>
+
+															<img src="img/svg/arrow.svg" draggable="false" alt="">
+														</button>
+
+														<div class="search-dropdown__list" style="height: 0px;">
+															<ul class="search-dropdown__inner">
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		zkušenosti</a>
+																</li>
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		zkušenosti</a>
+																</li>
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		zkušenosti</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+
+													<div class="search-dropdown__item">
+														<button class="search-dropdown__toggle btn">
+															<span>Vyberte úpravu klínu</span>
+
+															<img src="img/svg/arrow.svg" draggable="false" alt="">
+														</button>
+
+														<div class="search-dropdown__list" style="height: 0px;">
+															<ul class="search-dropdown__inner">
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		úpravu klínu</a>
+																</li>
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		úpravu klínu</a>
+																</li>
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		úpravu klínu</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+
+													<div class="search-dropdown__item">
+														<button class="search-dropdown__toggle btn">
+															<span>Černé</span>
+
+															<img src="img/svg/arrow.svg" draggable="false" alt="">
+														</button>
+
+														<div class="search-dropdown__list" style="height: 0px;">
+															<ul class="search-dropdown__inner">
+																<li class="search-dropdown__item"><a href="#!">Černé</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Černé</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Černé</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+
+													<div class="search-dropdown__item">
+														<button class="search-dropdown__toggle btn">
+															<span>Vyberte další kategorie</span>
+
+															<img src="img/svg/arrow.svg" draggable="false" alt="">
+														</button>
+
+														<div class="search-dropdown__list" style="height: 0px;">
+															<ul class="search-dropdown__inner">
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		další kategorie</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		další kategorie</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		další kategorie</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+
+													<div class="search-dropdown__item">
+														<button class="search-dropdown__toggle btn">
+															<span>Vyberte místo pro sex</span>
+
+															<img src="img/svg/arrow.svg" draggable="false" alt="">
+														</button>
+
+														<div class="search-dropdown__list" style="height: 0px;">
+															<ul class="search-dropdown__inner">
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		místo pro sex</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		místo pro sex</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Vyberte
+																		místo pro sex</a>
+																</li>
+															</ul>
+														</div>
+													</div>
+
+													<div class="search-dropdown__item">
+														<button class="search-dropdown__toggle btn">
+															<span>Ukrajinská</span>
+
+															<img src="img/svg/arrow.svg" draggable="false" alt="">
+														</button>
+
+														<div class="search-dropdown__list" style="height: 0px;">
+															<ul class="search-dropdown__inner">
+																<li class="search-dropdown__item"><a href="#!">Ukrajinská</a>
+																</li>
+
+																<li class="search-dropdown__item"><a href="#!">Ukrajinská</a>
+																</li>
+
+															</ul>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+
+										<!--  -->
+
+										<div class="working-hours">
+											<div class="working-hours__blocks">
+
+												<h2>Uveďte provozní dobu</h2>
+
+												<div class="working-hours__days">
+													<div class="working-hours__day">
+														<label class="working-hours__label">Pondělí</label>
+														<div class="search-dropdown__item">
+															<button class="search-dropdown__toggle btn">
+																<span>8:00 - 24:00</span>
+
+																<img src="img/svg/arrow.svg" draggable="false" alt="">
+															</button>
+
+															<div class="search-dropdown__list" style="height: 0px;">
+																<ul class="search-dropdown__inner">
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																</ul>
+															</div>
+														</div>
+													</div>
+
+													<div class="working-hours__day">
+														<label class="working-hours__label">Úterý</label>
+														<div class="search-dropdown__item">
+															<button class="search-dropdown__toggle btn">
+																<span>8:00 - 24:00</span>
+
+																<img src="img/svg/arrow.svg" draggable="false" alt="">
+															</button>
+
+															<div class="search-dropdown__list" style="height: 0px;">
+																<ul class="search-dropdown__inner">
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																</ul>
+															</div>
+														</div>
+													</div>
+
+													<div class="working-hours__day">
+														<label class="working-hours__label">Středa</label>
+														<div class="search-dropdown__item">
+															<button class="search-dropdown__toggle btn">
+																<span>8:00 - 24:00</span>
+
+																<img src="img/svg/arrow.svg" draggable="false" alt="">
+															</button>
+
+															<div class="search-dropdown__list" style="height: 0px;">
+																<ul class="search-dropdown__inner">
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																</ul>
+															</div>
+														</div>
+													</div>
+
+													<div class="working-hours__day">
+														<label class="working-hours__label">Čtvrtek</label>
+														<div class="search-dropdown__item">
+															<button class="search-dropdown__toggle btn">
+																<span>8:00 - 24:00</span>
+
+																<img src="img/svg/arrow.svg" draggable="false" alt="">
+															</button>
+
+															<div class="search-dropdown__list" style="height: 0px;">
+																<ul class="search-dropdown__inner">
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																</ul>
+															</div>
+														</div>
+													</div>
+
+													<div class="working-hours__day">
+														<label class="working-hours__label">Pátek</label>
+														<div class="search-dropdown__item">
+															<button class="search-dropdown__toggle btn">
+																<span>8:00 - 24:00</span>
+
+																<img src="img/svg/arrow.svg" draggable="false" alt="">
+															</button>
+
+															<div class="search-dropdown__list" style="height: 0px;">
+																<ul class="search-dropdown__inner">
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																</ul>
+															</div>
+														</div>
+													</div>
+
+													<div class="working-hours__day">
+														<label class="working-hours__label">Sobota</label>
+														<div class="search-dropdown__item">
+															<button class="search-dropdown__toggle btn">
+																<span>8:00 - 24:00</span>
+
+																<img src="img/svg/arrow.svg" draggable="false" alt="">
+															</button>
+
+															<div class="search-dropdown__list" style="height: 0px;">
+																<ul class="search-dropdown__inner">
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																</ul>
+															</div>
+														</div>
+													</div>
+
+													<div class="working-hours__day">
+														<label class="working-hours__label">Neděle</label>
+														<div class="search-dropdown__item">
+															<button class="search-dropdown__toggle btn">
+																<span>8:00 - 24:00</span>
+
+																<img src="img/svg/arrow.svg" draggable="false" alt="">
+															</button>
+
+															<div class="search-dropdown__list" style="height: 0px;">
+																<ul class="search-dropdown__inner">
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																	<li class="search-dropdown__item"><a href="#!">8:00
+																			- 24:00</a>
+																	</li>
+																</ul>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+
+										<div class="registration-options">
+											<div class="registration-options__blocks">
+												<div class="registration-options__block">
+													<div class="registration-options__top">
+														<img src="img/svg/photos.svg" class="registration-options__icon" draggable="false" alt="">
+
+														<div class="registration-options__descript">
+															<h2>Nahrajte své fotografie</h2>
+
+															<p>
+																Nahrejte jeden nebo více souborů do galerie.
+																Doporučujeme nahrávat vertikální fotografie, podobně
+																jako na Instagramu.
+																<a href="#!">Zde je příklad fotografie</a>
+															</p>
+														</div>
+
+														<div class="photo-list">
+															<div class="photo-item">
+																<img src="img/girls/01.webp" draggable="false" alt="">
+															</div>
+
+															<div class="photo-item">
+																<img src="img/girls/02.webp" draggable="false" alt="">
+															</div>
+
+															<div class="photo-item">
+																<img src="img/girls/03.webp" draggable="false" alt="">
+															</div>
+
+															<div class="photo-item">
+																<img src="img/girls/04.webp" draggable="false" alt="">
+															</div>
+
+															<div class="photo-item">
+																<img src="img/girls/05.webp" draggable="false" alt="">
+															</div>
+														</div>
+
+														<a href="#!" class="btn register" aria-label="Registrovat dívku">Nahrát fotografii</a>
+													</div>
+												</div>
+
+												<div class="registration-options__block registration-options__block2">
+													<div class="registration-options__top">
+														<img src="img/svg/videos.svg" class="registration-options__icon" draggable="false" alt="">
+
+														<div class="registration-options__descript">
+															<h2>Nahrajte své video</h2>
+
+															<p>
+																Nahrajte jedno nebo více videí do galerie. Doporučujeme
+																nahrávat videa ve vertikálním formátu, podobně jako na
+																Instagramu. <a href="#!">Zde je ukázkové video</a>
+															</p>
+														</div>
+
+														<div class="photo-list">
+															<div class="photo-item">
+																<img src="img/girls/01.webp" draggable="false" alt="">
+															</div>
+
+															<div class="photo-item">
+																<img src="img/girls/02.webp" draggable="false" alt="">
+															</div>
+
+															<div class="photo-item">
+																<img src="img/girls/03.webp" draggable="false" alt="">
+															</div>
+
+															<div class="photo-item">
+																<img src="img/girls/04.webp" draggable="false" alt="">
+															</div>
+
+															<div class="photo-item">
+																<img src="img/girls/05.webp" draggable="false" alt="">
+															</div>
+														</div>
+
+														<a href="#!" class="btn register" aria-label="Nahrát video">Nahrát video</a>
+													</div>
+												</div>
+											</div>
+										</div>
+
+
+									</div>
+								</div>
+
+								<div class="account-form__btns">
+									<a href="#!" class="btn create-profile" aria-label="Uložit dotazník">
+										<img src="img/svg/check-black.svg" draggable="false" alt="">
+										Uložit dotazník
+									</a>
+
+									<p>Kliknutím na tlačítko souhlasíte s našimi <span>zásadami zpracování
+											dat</span>
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!--  -->
+				</div>
+			</div>
+		</div>
+
+		<div class="footer">
+			<div class="footer__container">
+				<div class="footer__blocks">
+					<div class="footer__top">
+						<div class="footer__left-top">
+							<a href="index.html" class="logo" aria-label="Logo">
+								<img src="img/svg/logo.svg" alt="Logo" draggable="false">
+							</a>
+
+							<div class="footer-menu">
+								<div class="footer-menu__blocks">
+									<div class="footer-menu__column">
+										<h3 class="footer-menu__title">Praktiky</h3>
+										<ul class="footer-menu__list">
+											<li class="footer-menu__item"><a href="category.html">Holky na sex</a></li>
+											<li class="footer-menu__item"><a href="#!">Erotické masáže</a></li>
+											<li class="footer-menu__item"><a href="#!">BDSM</a></li>
+										</ul>
+									</div>
+
+									<div class="footer-menu__column">
+										<h3 class="footer-menu__title">Užitečné</h3>
+										<ul class="footer-menu__list">
+											<li class="footer-menu__item"><a href="podniky.html">Podmínky</a></li>
+											<li class="footer-menu__item"><a href="blog.html">Blog</a></li>
+											<li class="footer-menu__item"><a href="#!">Kontakt</a></li>
+										</ul>
+									</div>
+
+									<div class="footer-menu__column">
+										<h3 class="footer-menu__title">Dokumenty</h3>
+										<ul class="footer-menu__list">
+											<li class="footer-menu__item"><a href="#!">Obchodní podmínky</a>
+											</li>
+											<li class="footer-menu__item"><a href="#!">Odstoupení od smlouvy</a>
+											</li>
+											<li class="footer-menu__item"><a href="#!">Podmínky užití webového
+													rozhraní</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="footer__right-top">
+							<div class="buttons">
+								<a href="#!" class="btn log-in" aria-label="Přihlásit">Přihlásit</a>
+								<a href="#!" class="btn register" aria-label="Registrovat dívku">Registrovat dívku</a>
+							</div>
+
+							<div class="social-info">
+								<a href="malto:Support@escorthub.com" class="mail" aria-label="Support@escorthub.com">Support@escorthub.com</a>
+
+								<a href="#!" class="help" aria-label="Technická podpora">Technická podpora</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="footer__below">
+						<p class="copyright">
+							©2025 EscortHub
+						</p>
+
+						<div class="footer__languages">
+							<div class="footer__languages__item">
+								<svg class="icon footer__languages-icon">
+									<use xlink:href="img/icons/icons.svg#language"></use>
+								</svg>
+
+								<p>CS</p>
+							</div>
+
+							<a href="#!" class="btn up">
+								Nahoru
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="footer-mobile">
+					<div class="footer-mobile__blocks">
+						<div class="footer-mobile__top">
+							<a href="index.html" class="logo" aria-label="Logo">
+								<img src="img/svg/logo.svg" alt="Logo" draggable="false">
+							</a>
+
+							<div class="footer__languages">
+								<div class="footer__languages__item">
+									<svg class="icon footer__languages-icon">
+										<use xlink:href="img/icons/icons.svg#language"></use>
+									</svg>
+
+									<p>CS</p>
+								</div>
+
+								<a href="#!" class="btn log-in" aria-label="Přihlásit">Přihlásit</a>
+							</div>
+						</div>
+
+						<div class="footer__right-top">
+							<div class="buttons">
+								<a href="#!" class="btn register" aria-label="Registrovat dívku">Registrovat dívku</a>
+							</div>
+
+							<div class="social-info">
+								<a href="malto:Support@escorthub.com" class="mail" aria-label="Support@escorthub.com">Support@escorthub.com</a>
+
+								<a href="#!" class="help" aria-label="Technická podpora">Technická podpora</a>
+							</div>
+						</div>
+
+
+						<div class="footer-menu">
+							<div class="footer-menu__blocks">
+								<div class="footer-menu__column">
+									<h3 class="footer-menu__title">Praktiky</h3>
+									<ul class="footer-menu__list">
+										<li class="footer-menu__item"><a href="category.html">Holky na sex</a></li>
+										<li class="footer-menu__item"><a href="#!">Erotické masáže</a></li>
+										<li class="footer-menu__item"><a href="#!">BDSM</a></li>
+									</ul>
+								</div>
+
+								<div class="footer-menu__column">
+									<h3 class="footer-menu__title">Užitečné</h3>
+									<ul class="footer-menu__list">
+										<li class="footer-menu__item"><a href="podniky.html">Podmínky</a></li>
+										<li class="footer-menu__item"><a href="blog.html">Blog</a></li>
+										<li class="footer-menu__item"><a href="#!">Kontakt</a></li>
+									</ul>
+								</div>
+
+								<div class="footer-menu__column">
+									<h3 class="footer-menu__title">Dokumenty</h3>
+									<ul class="footer-menu__list">
+										<li class="footer-menu__item"><a href="#!">Obchodní podmínky</a>
+										</li>
+										<li class="footer-menu__item"><a href="#!">Odstoupení od smlouvy</a>
+										</li>
+										<li class="footer-menu__item"><a href="#!">Podmínky užití webového
+												rozhraní</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+
+						<div class="footer__below">
+							<p class="copyright">
+								©2025 EscortHub
+							</p>
+
+							<div class="footer__languages">
+								<a href="#!" class="btn up">
+									Nahoru
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="footer__copyright">
+				<div class="footer__copyright__container">
+					<p class="hide-mobile">
+						Provozovatel stránky nezaručuje aktuálnost a pravdivost inzerátů zde zveřejněných. Každý inzerát je
+						plnou odpovědností jeho vlastníka. Tato stránka slouží především k prezentaci reklamních inzerátů a
+						jako informační platforma, avšak nemá žádnou spojitost ani odpovědnost za obsah ani jednání stránek
+						či jednotlivců uvedených na ní. Poskytujeme prostor pro reklamu a nezabýváme se žádným způsobem
+						eskortní či prostituční činností. Vyzýváme návštěvníky, aby nám ohlásili jakýkoli podezřelý nebo
+						nelegální obsah. Nepřebíráme žádnou zodpovědnost a nezodpovídáme za obsah nebo činnost webových
+						stránek třetích stran či jednotlivců, na které můžete přistupovat prostřednictvím odkazů, e-mailů
+						nebo telefonních kontaktů z naší stránky.
+					</p>
+
+					<div class="data__descript">
+						<p class="text">
+							Provozovatel stránky nezaručuje aktuálnost a pravdivost inzerátů zde zveřejněných. Každý inzerát je
+							plnou odpovědností jeho vlastníka. Tato stránka slouží především k prezentaci reklamních
+							<span class="more-text" style="display: none;">
+								inzerátů a
+								jako informační platforma, avšak nemá žádnou spojitost ani odpovědnost za obsah ani jednání
+								stránek
+								či jednotlivců uvedených na ní. Poskytujeme prostor pro reklamu a nezabýváme se žádným způsobem
+								eskortní či prostituční činností. Vyzýváme návštěvníky, aby nám ohlásili jakýkoli podezřelý nebo
+								nelegální obsah. Nepřebíráme žádnou zodpovědnost a nezodpovídáme za obsah nebo činnost webových
+								stránek třetích stran či jednotlivců, na které můžete přistupovat prostřednictvím odkazů,
+								e-mailů
+								nebo telefonních kontaktů z naší stránky.
+							</span>
+							<a href="#" class="toggle-text">Celý text</a>
+						</p>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20251102183014"></script>
+	<script src="js/app.min.js?_v=20251102183014"></script>
+</body>
+
+</html>
